@@ -4,8 +4,12 @@ In many cases it's linear but not in our example. Curve we are trying to fit has
 
 # Intuitions - two stories
 
+
+## Distance
 You want to measure distance (easy to imagine) across values ranging from 0m to 1m. You have a rod of 1m in length and the ability to split it in half. While measuring distances close to 0, you want to split the rod in order to be more accurate. A shorter rod has more in common with numbers in this range. That is why, in the process of building a standard curve, it's best to use samples of various dilutions; we want to cover the whole range of possible dilutions so that test samples have some point of reference that makes sense for comparison (You don't want to measure the size of building with a ruler. 
 
+
+## Probabilities 
 This one is more technical, but it illustrates the need for standard curves. Imagine you have a Naive Bayes machine learning model and want to predict probabilities with it. You know the one outputted by the model aren't quite right. Somehow, a miracle happened, and you know the actual probabilities for 1000 observations. Using this phenomenon, you can compare the real probabilities to the one your model outputs. It turns out that Naive Bayes shifts probabilities either to 0 or 1. 
 
 
