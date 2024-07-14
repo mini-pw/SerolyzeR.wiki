@@ -27,5 +27,6 @@ It's hard to find info about this one, I guess it's relatively new product, also
 ![](https://resources.rndsystems.com/images/datasheets/intelliflex-ruo_luminex-intelliflex-single-reporter-197202211833.jpg)
 
 
+
 ## Multiplex capabilities
 Multiplex capabilities means how much antibodies I can measure at the same time (Multiplex capabilities = 1 for ELISA).
