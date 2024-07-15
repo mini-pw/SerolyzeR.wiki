@@ -8,7 +8,7 @@
 
 **Control** - known sample (either know concentration or if it's positive/ negative), used to validate how reliable are our measurements, if results of measurements greatly differs from ground truth, something is wrong, results shouldn't be treated seriously and experiment have to be redone.
 
-**CV** - ~~cross validation~~, coefficient of variation -  a relative measure of dispersion that is used to determine the variability of data.
+**CV** - ~~cross validation~~, coefficient of variation, a relative measure of dispersion that is used to determine the variability of data.
 
 **Dilution** - typically a number describing the proportion of the volume of the original (concentrated) solution to the total final volume after adding the solvent. This numerical expression can be in the form of a ratio, fraction, or dilution factor. If you mix 1 part juice with 1 part water, you get a 1:1 dilution, making the juice half as strong.
 
@@ -16,7 +16,7 @@
 
 **LOD** - limits of detection, minimal concentration  at which a measurement has a 95% probability of being greater than zero. (the lowest quantity or concentration of a component that can be reliably detected).
 
-**MAGPIX** - popular device used to measure light intensity, for more head to [[Luminex lineup of devices]].
+**MAGPIX** - popular device used to measure light intensity, for more head to [wiki page about luminex devices](https://github.com/mini-pw/PvSTATEM/wiki/Luminex-devices).
 
 **MFI** - Mean, or Median, Fluorescence Intensity (value that Luminex devices are measuring).
 
@@ -28,7 +28,7 @@
 
 **Solvent** - chemical substance that is used to dissolve or dilute other substances or materials (water in a salty water)
 
-**Standard curve** - think of a standard curve as you think of a ruler. It is a concept/tool used to measure concentration or dilution. We can't measure it directly, so we measure the intensity of light, and using a standard curve, we translate the value we know to the value we want to know. *Sometimes samples used to create standard curve are called standard curve; I know it's stupid, but be aware.* For more details head to [[Standard curve]].
+**Standard curve** - think of a standard curve as you think of a ruler. It is a concept/tool used to measure concentration or dilution. We can't measure it directly, so we measure the intensity of light, and using a standard curve, we translate the value we know to the value we want to know. *Sometimes samples used to create standard curve are called standard curve; I know it's stupid, but be aware.* For more details head to [wiki page about standard curves](https://github.com/mini-pw/PvSTATEM/wiki/Standard-curves).
 
 **Test sample** - an actual sample in which we want to measure the concentration or existence of some substance. We cannot measure it directly, but thanks to methods such as ELISA or xMAP, we can translate other measurements into quantity of interest. 
 
